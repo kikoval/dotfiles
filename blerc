@@ -4,3 +4,6 @@
 # Terminals send Tab as C-i, so bind both.
 ble-bind -m auto_complete -f C-i auto_complete/insert
 ble-bind -m auto_complete -f TAB auto_complete/insert
+
+# do not show "[ble: exit N]" after a failed command
+bleopt exec_errexit_mark=
