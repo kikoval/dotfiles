@@ -1,0 +1,10 @@
+# installed by vim-addon-manager
+vim/The_NERD_tree/
+vim/matchit.zip/
+vim/surround/
+vim/tlib/
+vim/vim-pi/
+vim/vim-twig/
+
+# editor history
+vim/.netrwhist
