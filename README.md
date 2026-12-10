@@ -12,9 +12,8 @@ Installation
 ------------
 
 ``` bash
-$ git clone git://github.com/kikoval/dotfiles ~/dotfiles
+$ git clone --recursive https://github.com/kikoval/dotfiles.git ~/dotfiles
 $ cd ~/dotfiles
-$ git submodule init && git submodule update
 $ ./makesymlinks.sh
 $ source ~/.bashrc
 ```
