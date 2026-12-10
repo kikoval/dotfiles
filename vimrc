@@ -32,7 +32,7 @@ set nu
 " Colors and Fonts
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " have syntax highlighting in terminals which can display colours:
-if has('syntax') && ((&t_Co > 2) || has('gui_runing'))
+if has('syntax') && ((&t_Co > 2) || has('gui_running'))
   syntax on
   " Zvýrazňování výsledků hledání
   set hls
