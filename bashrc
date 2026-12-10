@@ -162,15 +162,10 @@ PS4='+ '
 pimp_prompt
 
 
-# Added by LM Studio CLI (lms)
-case ":$PATH:" in *":$HOME/.lmstudio/bin:"*) ;; *) export PATH="$PATH:$HOME/.lmstudio/bin";; esac
-
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f "$HOME/google-cloud-sdk/path.bash.inc" ]; then . "$HOME/google-cloud-sdk/path.bash.inc"; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f "$HOME/google-cloud-sdk/completion.bash.inc" ]; then . "$HOME/google-cloud-sdk/completion.bash.inc"; fi
 case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH";; esac
+
+# machine-specific settings, not in git
+[ -f ~/.bashrc.local ] && . ~/.bashrc.local
 
 # must stay last
 [[ ${BLE_VERSION-} ]] && ble-attach
