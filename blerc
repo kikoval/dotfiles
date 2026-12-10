@@ -1,0 +1,6 @@
+# ble.sh settings, read by ble.sh at startup
+
+# Tab accepts the shown autosuggestion; without one, Tab completes as usual.
+# Terminals send Tab as C-i, so bind both.
+ble-bind -m auto_complete -f C-i auto_complete/insert
+ble-bind -m auto_complete -f TAB auto_complete/insert

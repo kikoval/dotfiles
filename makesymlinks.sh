@@ -6,7 +6,7 @@ set -eu
 
 dir=$(cd "$(dirname "$0")" && pwd)
 olddir=~/dotfiles_old
-files="bashrc vimrc vim gitconfig ackrc tigrc"
+files="bashrc blerc vimrc vim gitconfig ackrc tigrc"
 
 for file in $files; do
     target=~/.$file
