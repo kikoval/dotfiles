@@ -5,7 +5,6 @@
 [color]
 	ui = true
 [alias]
-        branch = branch --sort=-committerdate
         br = branch -a
         brloc = !git branch -vv | cut -c 3- | awk '$3 !~/\\[/ { print $1 }' # non-tracking local branches
         brd = branch -D
@@ -16,7 +15,7 @@
         co = checkout
         cob = checkout -b
         redocommit = reset --soft HEAD^
-        unstage = reset -- HEAD
+        unstage = reset HEAD --
         pl = pull
         ph = push
         lg = log -p --graph
@@ -38,3 +37,5 @@
 	required = true
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
+[branch]
+	sort = -committerdate
