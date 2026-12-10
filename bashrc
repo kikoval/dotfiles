@@ -92,6 +92,7 @@ alias lsnew='ls -al --time-style=+%D | grep "$(date +%D)"'
 alias docker-rmall='docker rm -f `docker ps -a -q`'
 alias podman-rmall='podman rm -af'
 
+alias ts=tailscale
 
 # Alias definitions.
 # You may want to put all your additions into a separate file like
